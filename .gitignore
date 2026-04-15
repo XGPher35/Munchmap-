@@ -1,0 +1,10 @@
+.env
+node_modules
+venv
+env
+.test.py
+.calculate_similarity__.py  
+.calculate_similarity_main.py    
+.restaurant_indices.json
+files_
+.cleaned_reviews_with_count.csv

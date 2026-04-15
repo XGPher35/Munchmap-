@@ -1,0 +1,84 @@
+.restaurant-search-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.search-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-input {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.restaurant-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.restaurant-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.restaurant-card h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.address {
+    color: #666;
+    margin: 5px 0;
+}
+
+.rating {
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stars {
+    color: #ffc107;
+    font-size: 1.2em;
+}
+
+.categories {
+    font-style: italic;
+    color: #555;
+    margin: 10px 0;
+}
+
+.hours {
+    margin-top: 15px;
+}
+
+.hours h4 {
+    margin-bottom: 5px;
+}
+
+.loading,
+.error {
+    padding: 10px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.error {
+    color: #d32f2f;
+    background: #ffebee;
+}
+
+.results-summary {
+    margin: 10px 0;
+    font-weight: bold;
+}
