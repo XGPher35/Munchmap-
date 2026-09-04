@@ -74,5 +74,3 @@ npm run dev
 You should now be able to access the app at `http://localhost:5173` (or the port specified in your terminal).
 
 ---
-
-Enjoy MunchMap!
